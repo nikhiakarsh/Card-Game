@@ -80,7 +80,7 @@ function App() {
             <p>You matched every pair in {moves} moves.</p>
           </div>
         ) : (
-          <div className="card-grid" role="grid" aria-label="Memory cards">
+          <div className="card-grid" role="group" aria-label="Memory cards">
             {cards.map((card, index) => {
               const isMatched = matched.includes(card.id);
               const isFlipped = flipped.includes(index) || isMatched;
@@ -97,7 +97,6 @@ function App() {
                   onClick={() => handleCardClick(index)}
                   aria-label={isFlipped ? `Card ${card.value}` : 'Face-down card'}
                   aria-pressed={isFlipped}
-                  role="gridcell"
                 >
                   <span className="card-inner">
                     <span className="card-face card-back">
