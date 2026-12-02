@@ -116,6 +116,16 @@ function App() {
           <span aria-hidden="true">↻</span>
           New Game
         </button>
+
+        <section className="rules" aria-labelledby="rules-heading">
+          <h2 id="rules-heading">How to play</h2>
+          <ul>
+            <li>Flip two cards per turn to reveal their numbers.</li>
+            <li>Matching pairs are removed from the board.</li>
+            <li>If they do not match, both cards turn face-down after a short pause.</li>
+            <li>Match all five pairs to clear the board and win.</li>
+          </ul>
+        </section>
       </section>
     </main>
   );
